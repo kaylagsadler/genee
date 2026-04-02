@@ -9,7 +9,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "generate-theme": "tsx scripts/generate-theme.ts"
+    "generate-theme": "tsx scripts/generate-theme.ts",
+    "generate-icons": "svgr --out-dir app/design-system/icons/react -- app/design-system/icons"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",
@@ -19,6 +20,7 @@
     "react-dom": "19.2.3"
   },
   "devDependencies": {
+    "@svgr/cli": "^8.1.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

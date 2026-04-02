@@ -1,0 +1,8 @@
+{
+  "typescript": true,
+  "dimensions": false,
+  "replaceAttrValues": {
+    "#01444E": "currentColor",
+    "#00494F": "currentColor"
+  }
+}

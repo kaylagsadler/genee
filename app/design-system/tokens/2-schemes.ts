@@ -1,49 +1,42 @@
 import { brandBaseColors } from './1-colors'
 
-export const gray = {
-  '900': brandBaseColors.black,
-  '800': '#2E2E2E',
-  '700': '#3A3A3A',
-  '600': '#525252',
-  '500': '#6B6B6B',
-  '400': '#878787',
-  '300': '#ADADAD',
-  '200': '#C8C8C8',
-  '100': '#E0E0E0',
-  '050': '#EFEFEF',
-  '010': '#F7F7F7',
-  '001': '#FDFCFC',
+export const neutral = {
+  '900': '#1A1A1A',
+  '800': '#373737',
+  '700': '#4F4F4F',
+  '600': '#6A6A6A',
+  '500': '#8C8C8C',
+  '400': '#B0B0B0',
+  '300': '#C8C8C8',
+  '200': '#E0E0E0',
+  '100': '#F5F5F5',
+  '050': '#FCFCFC',
+  '010': '#FFFEFC',
 } as const
 
-export const teal = {
-  '900': '#021E25',
-  '800': '#043540',
-  '700': '#064A57',
-  '600': '#0A5E6E',
-  '500': brandBaseColors.teal,
-  '400': '#1A8FA4',
-  '300': '#1AAABB',
-  '200': '#3DC4D8',
-  '100': '#76DAEA',
-  '050': '#B2F0F8',
-  '010': '#DAFAFF',
-  '001': '#F0FEFF',
+export const sand = {
+  '900': '#4A3F37',
+  '800': '#6B6055',
+  '700': '#8A8075',
+  '600': '#A79E94',
+  '500': '#C4BFBC',
+  '400': '#DED7D1',
+  '300': '#EFE8E0',
+  '200': brandBaseColors.primary.sand,
+  '100': '#FBF7F1',
+  '050': '#FEFBF7',
+  '010': '#FFFCF8',
 } as const
 
-export const pink = {
-  '900': '#530025',
-  '800': '#BF0040',
-  '700': '#C2005A',
-  '600': '#E8006A',
-  '500': brandBaseColors.pink,
-  '400': '#FF4F8A',
-  '300': '#FF80AB',
-  '200': '#FFAAC8',
-  '100': '#FFC0DE',
-  '050': '#FFDAEB',
-  '010': '#FFECF3',
-  '001': '#FFF6F9',
+export const white = {
+  white: '#FFFFFF',
+  white10: '#FFFFFF1A',
+  white30: '#FFFFFF4D',
 } as const
 
-export const white = brandBaseColors.white
+export const black = {
+  black: '#000000',
+  black10: '#0000001A',
+  black30: '#0000004D',
+} as const
 

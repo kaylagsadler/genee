@@ -6,9 +6,10 @@ import * as fs from 'fs'
 import * as path from 'path'
 import { fileURLToPath } from 'url'
 import { brandBaseColors } from '../app/design-system/tokens/1-colors'
-import { gray, teal, pink } from '../app/design-system/tokens/2-schemes'
-import { fontFamily, fontWeight, fontSize, lineHeight, typeStyles } from '../app/design-system/tokens/3-typography'
-import { radius } from '../app/design-system/tokens/4-radius'
+import { neutral, sand, white, black } from '../app/design-system/tokens/2-schemes'
+import { fontFamily, fontWeight, fontSize, lineHeight, typeStyles, responsiveFontSizeOverrides } from '../app/design-system/tokens/3-typography'
+import { radius, responsiveRadiusOverrides } from '../app/design-system/tokens/4-radius'
+import { breakpoints } from '../app/design-system/tokens/5-breakpoints'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const outPath = path.resolve(__dirname, '../app/design-system/tokens/theme-generated.css')
@@ -50,7 +51,7 @@ function emitSingleVar(name: string, value: string): string {
   return `  --${name}: ${value};`
 }
 
-const scaleOrder = ['900', '800', '700', '600', '500', '400', '300', '200', '100', '050', '010', '001']
+const scaleOrder = ['900', '800', '700', '600', '500', '400', '300', '200', '100', '050', '010']
 
 function emitTypeStyles(
   prefix: string,
@@ -83,38 +84,26 @@ function emitTypeStyles(
 }
 
 const themeVars = [
-  `  /* Gray scale */`,
-  emitVars(
-    'color-gray',
-    gray as Record<string, string>,
-    {
-      '900': brandBaseColors.black,
-    },
-    scaleOrder
-  ),
+  `  /* Brand base – primary */`,
+  emitVars('color-brand-primary', brandBaseColors.primary as unknown as Record<string, string>),
   '',
-  `  /* Teal scale */`,
-  emitVars(
-    'color-teal',
-    teal as Record<string, string>,
-    {
-      '500': brandBaseColors.teal,
-    },
-    scaleOrder
-  ),
+  `  /* Brand base – secondary */`,
+  emitVars('color-brand-secondary', brandBaseColors.secondary as unknown as Record<string, string>),
   '',
-  `  /* Pink scale */`,
-  emitVars(
-    'color-pink',
-    pink as Record<string, string>,
-    {
-      '500': brandBaseColors.pink,
-    },
-    scaleOrder
-  ),
+  `  /* Brand base – alpha */`,
+  emitVars('color-brand-alpha', brandBaseColors.alpha as unknown as Record<string, string>),
   '',
-  `  /* Named color aliases */`,
-  emitSingleVar('color-white', brandBaseColors.white),
+  `  /* Neutral scale */`,
+  emitVars('color-neutral', neutral as Record<string, string>, {}, scaleOrder),
+  '',
+  `  /* Sand scale */`,
+  emitVars('color-sand', sand as Record<string, string>, {}, scaleOrder),
+  '',
+  `  /* White */`,
+  emitVars('color', white as unknown as Record<string, string>),
+  '',
+  `  /* Black */`,
+  emitVars('color', black as unknown as Record<string, string>),
   '',
   `  /* Typography base tokens */`,
   emitVars('font-family', fontFamily as Record<string, string>),
@@ -173,6 +162,27 @@ function emitTypeUtilityClasses(
     .join('\n\n')
 }
 
+function emitResponsiveOverrides(bp: 'tablet' | 'mobile'): string {
+  const lines: string[] = []
+
+  for (const [name, overrides] of Object.entries(responsiveFontSizeOverrides)) {
+    const value = overrides[bp]
+    if (!value) continue
+    lines.push(`    ${toCssVarName('font-size', name)}: ${value};`)
+  }
+
+  for (const [name, overrides] of Object.entries(responsiveRadiusOverrides)) {
+    const value = overrides[bp]
+    if (!value) continue
+    lines.push(`    ${toCssVarName('radius', name)}: ${value};`)
+  }
+
+  return lines.join('\n')
+}
+
+const tabletOverrides = emitResponsiveOverrides('tablet')
+const mobileOverrides = emitResponsiveOverrides('mobile')
+
 const css = `/* Generated from design tokens - DO NOT EDIT BY HAND; run npm run generate-theme */
 
 @theme inline {
@@ -181,6 +191,20 @@ ${themeVars}
 
 :root {
 ${themeVars}
+}
+
+/* Tablet overrides (max-width: ${breakpoints.tablet}) */
+@media (max-width: ${breakpoints.tablet}) {
+  :root {
+${tabletOverrides}
+  }
+}
+
+/* Mobile overrides (max-width: ${breakpoints.mobile}) */
+@media (max-width: ${breakpoints.mobile}) {
+  :root {
+${mobileOverrides}
+  }
 }
 
 /* Typography utility classes */

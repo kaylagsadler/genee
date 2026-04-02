@@ -1,293 +1,459 @@
 /* Generated from design tokens - DO NOT EDIT BY HAND; run npm run generate-theme */
 
 @theme inline {
-  /* Gray scale */
-  --color-gray-900: #0D0D0D;
-  --color-gray-800: #2E2E2E;
-  --color-gray-700: #3A3A3A;
-  --color-gray-600: #525252;
-  --color-gray-500: #6B6B6B;
-  --color-gray-400: #878787;
-  --color-gray-300: #ADADAD;
-  --color-gray-200: #C8C8C8;
-  --color-gray-100: #E0E0E0;
-  --color-gray-050: #EFEFEF;
-  --color-gray-010: #F7F7F7;
-  --color-gray-001: #FDFCFC;
-  /* Teal scale */
-  --color-teal-900: #021E25;
-  --color-teal-800: #043540;
-  --color-teal-700: #064A57;
-  --color-teal-600: #0A5E6E;
-  --color-teal-500: #0E7485;
-  --color-teal-400: #1A8FA4;
-  --color-teal-300: #1AAABB;
-  --color-teal-200: #3DC4D8;
-  --color-teal-100: #76DAEA;
-  --color-teal-050: #B2F0F8;
-  --color-teal-010: #DAFAFF;
-  --color-teal-001: #F0FEFF;
-  /* Pink scale */
-  --color-pink-900: #530025;
-  --color-pink-800: #BF0040;
-  --color-pink-700: #C2005A;
-  --color-pink-600: #E8006A;
-  --color-pink-500: #FF2D78;
-  --color-pink-400: #FF4F8A;
-  --color-pink-300: #FF80AB;
-  --color-pink-200: #FFAAC8;
-  --color-pink-100: #FFC0DE;
-  --color-pink-050: #FFDAEB;
-  --color-pink-010: #FFECF3;
-  --color-pink-001: #FFF6F9;
-  /* Named color aliases */
+  /* Brand base – primary */
+  --color-brand-primary-blue: #01444E;
+  --color-brand-primary-lime-green: #D8F370;
+  --color-brand-primary-sand: #F7EFE2;
+  --color-brand-primary-forest-green: #717917;
+  --color-brand-primary-lavender: #BDB8DA;
+  /* Brand base – secondary */
+  --color-brand-secondary-navy-blue: #152541;
+  --color-brand-secondary-pale-green: #F7FFDA;
+  --color-brand-secondary-brown: #674C36;
+  --color-brand-secondary-gold: #FFBD27;
+  --color-brand-secondary-pale-purple: #F2F0FF;
+  /* Brand base – alpha */
+  --color-brand-alpha-brown50: #674C3680;
+  /* Neutral scale */
+  --color-neutral-900: #1A1A1A;
+  --color-neutral-800: #373737;
+  --color-neutral-700: #4F4F4F;
+  --color-neutral-600: #6A6A6A;
+  --color-neutral-500: #8C8C8C;
+  --color-neutral-400: #B0B0B0;
+  --color-neutral-300: #C8C8C8;
+  --color-neutral-200: #E0E0E0;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-050: #FCFCFC;
+  --color-neutral-010: #FFFEFC;
+  /* Sand scale */
+  --color-sand-900: #4A3F37;
+  --color-sand-800: #6B6055;
+  --color-sand-700: #8A8075;
+  --color-sand-600: #A79E94;
+  --color-sand-500: #C4BFBC;
+  --color-sand-400: #DED7D1;
+  --color-sand-300: #EFE8E0;
+  --color-sand-200: #F7EFE2;
+  --color-sand-100: #FBF7F1;
+  --color-sand-050: #FEFBF7;
+  --color-sand-010: #FFFCF8;
+  /* White */
   --color-white: #FFFFFF;
+  --color-white10: #FFFFFF1A;
+  --color-white30: #FFFFFF4D;
+  /* Black */
+  --color-black: #000000;
+  --color-black10: #0000001A;
+  --color-black30: #0000004D;
   /* Typography base tokens */
-  --font-family-primary: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
+  --font-family-primary: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-family-display: 'Broadsheet LDO', Georgia, 'Times New Roman', serif;
   --font-weight-light: 300;
   --font-weight-regular: 400;
-  --font-weight-medium: 500;
-  --font-weight-semi-bold: 600;
   --font-weight-bold: 700;
-  --font-weight-extra-bold: 800;
-  --font-weight-black: 900;
-  --font-size-1: 0.625rem;
-  --font-size-2: 0.6875rem;
-  --font-size-3: 0.8125rem;
-  --font-size-4: 0.84375rem;
-  --font-size-5: 1rem;
-  --font-size-6: 1.25rem;
-  --font-size-7: 2rem;
-  --font-size-8: 2.5rem;
-  --font-size-9: 3rem;
-  --font-size-10: 3.5rem;
-  --line-height-tight: 0.8;
-  --line-height-small: 1.05;
-  --line-height-normal: 1.25;
+  --font-size-display-xl: 5.5rem;
+  --font-size-display-lg: 4.5rem;
+  --font-size-heading-xl: 3.75rem;
+  --font-size-heading-lg: 3.5rem;
+  --font-size-heading-md: 2.5rem;
+  --font-size-heading-sm: 2rem;
+  --font-size-heading-xs: 1.5rem;
+  --font-size-heading-xxs: 1.25rem;
+  --font-size-body-lg: 1.125rem;
+  --font-size-body-md: 1rem;
+  --font-size-body-sm: 0.875rem;
+  --font-size-body-xs: 0.75rem;
+  --line-height-tight: 0.95;
+  --line-height-small: 1.1;
+  --line-height-normal: 1.2;
   --line-height-relaxed: 1.5;
-  --line-height-loose: 1.65;
   /* Radius scale */
-  --radius-none: 0;
-  --radius-xs: 0.25rem;
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --radius-xl: 1.5rem;
-  --radius-full: 9999px;
+  --radius-xs: 0.5rem;
+  --radius-sm: 1rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-xxl: 2.5rem;
+  --radius-xxxl: 3rem;
+  --radius-full: 500px;
   /* Typography styles */
-  --type-display-d1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-display-d1-font-size: 3.5rem;
-  --type-display-d1-font-weight: 800;
-  --type-display-d1-line-height: 1.5;
-  --type-display-d2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-display-d2-font-size: 3.5rem;
-  --type-display-d2-font-weight: 400;
-  --type-display-d2-line-height: 1.5;
-  --type-heading-default-h4-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-default-h4-font-size: 1.25rem;
+  --type-display-d1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-display-d1-font-size: var(--font-size-display-xl);
+  --type-display-d1-font-weight: 700;
+  --type-display-d1-line-height: 0.95;
+  --type-display-d1-letter-spacing: -0.015em;
+  --type-display-d2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-display-d2-font-size: var(--font-size-display-lg);
+  --type-display-d2-font-weight: 700;
+  --type-display-d2-line-height: 0.95;
+  --type-display-d2-letter-spacing: -0.015em;
+  --type-heading-default-h1-font-family: 'Broadsheet LDO', Georgia, 'Times New Roman', serif;
+  --type-heading-default-h1-font-size: var(--font-size-heading-xl);
+  --type-heading-default-h1-font-weight: 400;
+  --type-heading-default-h1-line-height: 1.2;
+  --type-heading-default-h1-letter-spacing: -0.015em;
+  --type-heading-default-h2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h2-font-size: var(--font-size-heading-lg);
+  --type-heading-default-h2-font-weight: 400;
+  --type-heading-default-h2-line-height: 1.2;
+  --type-heading-default-h2-letter-spacing: -0.015em;
+  --type-heading-default-h3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h3-font-size: var(--font-size-heading-md);
+  --type-heading-default-h3-font-weight: 400;
+  --type-heading-default-h3-line-height: 1.2;
+  --type-heading-default-h3-letter-spacing: -0.015em;
+  --type-heading-default-h4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h4-font-size: var(--font-size-heading-sm);
   --type-heading-default-h4-font-weight: 400;
-  --type-heading-default-h4-line-height: 1.25;
-  --type-heading-strong-h1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h1-font-size: 3rem;
+  --type-heading-default-h4-line-height: 1.2;
+  --type-heading-default-h4-letter-spacing: -0.015em;
+  --type-heading-default-h5-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h5-font-size: var(--font-size-heading-xs);
+  --type-heading-default-h5-font-weight: 400;
+  --type-heading-default-h5-line-height: 1.5;
+  --type-heading-default-h5-letter-spacing: -0.015em;
+  --type-heading-default-h6-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h6-font-size: var(--font-size-heading-xxs);
+  --type-heading-default-h6-font-weight: 400;
+  --type-heading-default-h6-line-height: 1.5;
+  --type-heading-default-h6-letter-spacing: -0.015em;
+  --type-heading-strong-h1-font-family: 'Broadsheet LDO', Georgia, 'Times New Roman', serif;
+  --type-heading-strong-h1-font-size: var(--font-size-heading-xl);
   --type-heading-strong-h1-font-weight: 700;
-  --type-heading-strong-h1-line-height: 1.05;
-  --type-heading-strong-h2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h2-font-size: 2.5rem;
+  --type-heading-strong-h1-line-height: 1.2;
+  --type-heading-strong-h1-letter-spacing: -0.015em;
+  --type-heading-strong-h2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h2-font-size: var(--font-size-heading-lg);
   --type-heading-strong-h2-font-weight: 700;
-  --type-heading-strong-h2-line-height: 1.25;
-  --type-heading-strong-h3-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h3-font-size: 2rem;
-  --type-heading-strong-h3-font-weight: 600;
-  --type-heading-strong-h3-line-height: 1.25;
-  --type-heading-strong-h4-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h4-font-size: 1.25rem;
-  --type-heading-strong-h4-font-weight: 600;
-  --type-heading-strong-h4-line-height: 1.25;
-  --type-body-default-b1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-default-b1-font-size: 1rem;
+  --type-heading-strong-h2-line-height: 1.1;
+  --type-heading-strong-h2-letter-spacing: -0.015em;
+  --type-heading-strong-h3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h3-font-size: var(--font-size-heading-md);
+  --type-heading-strong-h3-font-weight: 700;
+  --type-heading-strong-h3-line-height: 1.2;
+  --type-heading-strong-h3-letter-spacing: -0.015em;
+  --type-heading-strong-h4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h4-font-size: var(--font-size-heading-sm);
+  --type-heading-strong-h4-font-weight: 700;
+  --type-heading-strong-h4-line-height: 1.2;
+  --type-heading-strong-h4-letter-spacing: -0.015em;
+  --type-heading-strong-h5-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h5-font-size: var(--font-size-heading-xs);
+  --type-heading-strong-h5-font-weight: 700;
+  --type-heading-strong-h5-line-height: 1.2;
+  --type-heading-strong-h5-letter-spacing: -0.015em;
+  --type-heading-strong-h6-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h6-font-size: var(--font-size-heading-xxs);
+  --type-heading-strong-h6-font-weight: 700;
+  --type-heading-strong-h6-line-height: 1.5;
+  --type-heading-strong-h6-letter-spacing: -0.015em;
+  --type-body-light-b1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b1-font-size: var(--font-size-body-lg);
+  --type-body-light-b1-font-weight: 300;
+  --type-body-light-b1-line-height: 1.5;
+  --type-body-light-b1-letter-spacing: -0.015em;
+  --type-body-light-b2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b2-font-size: var(--font-size-body-md);
+  --type-body-light-b2-font-weight: 300;
+  --type-body-light-b2-line-height: 1.5;
+  --type-body-light-b2-letter-spacing: -0.015em;
+  --type-body-light-b3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b3-font-size: var(--font-size-body-sm);
+  --type-body-light-b3-font-weight: 300;
+  --type-body-light-b3-line-height: 1.5;
+  --type-body-light-b3-letter-spacing: -0.015em;
+  --type-body-light-b4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b4-font-size: var(--font-size-body-xs);
+  --type-body-light-b4-font-weight: 300;
+  --type-body-light-b4-line-height: 1.5;
+  --type-body-light-b4-letter-spacing: -0.015em;
+  --type-body-default-b1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b1-font-size: var(--font-size-body-lg);
   --type-body-default-b1-font-weight: 400;
-  --type-body-default-b1-line-height: 1.65;
-  --type-body-default-b2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-default-b2-font-size: 0.84375rem;
+  --type-body-default-b1-line-height: 1.5;
+  --type-body-default-b1-letter-spacing: -0.015em;
+  --type-body-default-b2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b2-font-size: var(--font-size-body-md);
   --type-body-default-b2-font-weight: 400;
-  --type-body-default-b2-line-height: 1.65;
-  --type-body-default-b3-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-default-b3-font-size: 0.6875rem;
+  --type-body-default-b2-line-height: 1.5;
+  --type-body-default-b2-letter-spacing: -0.015em;
+  --type-body-default-b3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b3-font-size: var(--font-size-body-sm);
   --type-body-default-b3-font-weight: 400;
-  --type-body-default-b3-line-height: 1.65;
-  --type-body-strong-b1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-strong-b1-font-size: 1rem;
-  --type-body-strong-b1-font-weight: 500;
-  --type-body-strong-b1-line-height: 1.65;
-  --type-body-strong-b2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-strong-b2-font-size: 0.84375rem;
-  --type-body-strong-b2-font-weight: 500;
-  --type-body-strong-b2-line-height: 1.65;
-  --type-body-strong-b3-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-strong-b3-font-size: 0.6875rem;
-  --type-body-strong-b3-font-weight: 500;
-  --type-body-strong-b3-line-height: 1.65;
-  --type-mono-m1-font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
-  --type-mono-m1-font-size: 0.8125rem;
-  --type-mono-m1-font-weight: 500;
-  --type-mono-m1-line-height: 0.8;
-  --type-mono-m1-letter-spacing: 0.1em;
-  --type-mono-m2-font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
-  --type-mono-m2-font-size: 0.6875rem;
-  --type-mono-m2-font-weight: 500;
-  --type-mono-m2-line-height: 0.8;
-  --type-mono-m2-letter-spacing: 0.1em;
-  --type-mono-m3-font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
-  --type-mono-m3-font-size: 0.625rem;
-  --type-mono-m3-font-weight: 500;
-  --type-mono-m3-line-height: 0.8;
-  --type-mono-m3-letter-spacing: 0.1em;
+  --type-body-default-b3-line-height: 1.5;
+  --type-body-default-b3-letter-spacing: -0.015em;
+  --type-body-default-b4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b4-font-size: var(--font-size-body-xs);
+  --type-body-default-b4-font-weight: 400;
+  --type-body-default-b4-line-height: 1.5;
+  --type-body-default-b4-letter-spacing: -0.015em;
+  --type-body-strong-b1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b1-font-size: var(--font-size-body-lg);
+  --type-body-strong-b1-font-weight: 700;
+  --type-body-strong-b1-line-height: 1.5;
+  --type-body-strong-b1-letter-spacing: -0.015em;
+  --type-body-strong-b2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b2-font-size: var(--font-size-body-md);
+  --type-body-strong-b2-font-weight: 700;
+  --type-body-strong-b2-line-height: 1.5;
+  --type-body-strong-b2-letter-spacing: -0.015em;
+  --type-body-strong-b3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b3-font-size: var(--font-size-body-sm);
+  --type-body-strong-b3-font-weight: 700;
+  --type-body-strong-b3-line-height: 1.5;
+  --type-body-strong-b3-letter-spacing: -0.015em;
+  --type-body-strong-b4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b4-font-size: var(--font-size-body-xs);
+  --type-body-strong-b4-font-weight: 700;
+  --type-body-strong-b4-line-height: 1.5;
+  --type-body-strong-b4-letter-spacing: -0.015em;
 }
 
 :root {
-  /* Gray scale */
-  --color-gray-900: #0D0D0D;
-  --color-gray-800: #2E2E2E;
-  --color-gray-700: #3A3A3A;
-  --color-gray-600: #525252;
-  --color-gray-500: #6B6B6B;
-  --color-gray-400: #878787;
-  --color-gray-300: #ADADAD;
-  --color-gray-200: #C8C8C8;
-  --color-gray-100: #E0E0E0;
-  --color-gray-050: #EFEFEF;
-  --color-gray-010: #F7F7F7;
-  --color-gray-001: #FDFCFC;
-  /* Teal scale */
-  --color-teal-900: #021E25;
-  --color-teal-800: #043540;
-  --color-teal-700: #064A57;
-  --color-teal-600: #0A5E6E;
-  --color-teal-500: #0E7485;
-  --color-teal-400: #1A8FA4;
-  --color-teal-300: #1AAABB;
-  --color-teal-200: #3DC4D8;
-  --color-teal-100: #76DAEA;
-  --color-teal-050: #B2F0F8;
-  --color-teal-010: #DAFAFF;
-  --color-teal-001: #F0FEFF;
-  /* Pink scale */
-  --color-pink-900: #530025;
-  --color-pink-800: #BF0040;
-  --color-pink-700: #C2005A;
-  --color-pink-600: #E8006A;
-  --color-pink-500: #FF2D78;
-  --color-pink-400: #FF4F8A;
-  --color-pink-300: #FF80AB;
-  --color-pink-200: #FFAAC8;
-  --color-pink-100: #FFC0DE;
-  --color-pink-050: #FFDAEB;
-  --color-pink-010: #FFECF3;
-  --color-pink-001: #FFF6F9;
-  /* Named color aliases */
+  /* Brand base – primary */
+  --color-brand-primary-blue: #01444E;
+  --color-brand-primary-lime-green: #D8F370;
+  --color-brand-primary-sand: #F7EFE2;
+  --color-brand-primary-forest-green: #717917;
+  --color-brand-primary-lavender: #BDB8DA;
+  /* Brand base – secondary */
+  --color-brand-secondary-navy-blue: #152541;
+  --color-brand-secondary-pale-green: #F7FFDA;
+  --color-brand-secondary-brown: #674C36;
+  --color-brand-secondary-gold: #FFBD27;
+  --color-brand-secondary-pale-purple: #F2F0FF;
+  /* Brand base – alpha */
+  --color-brand-alpha-brown50: #674C3680;
+  /* Neutral scale */
+  --color-neutral-900: #1A1A1A;
+  --color-neutral-800: #373737;
+  --color-neutral-700: #4F4F4F;
+  --color-neutral-600: #6A6A6A;
+  --color-neutral-500: #8C8C8C;
+  --color-neutral-400: #B0B0B0;
+  --color-neutral-300: #C8C8C8;
+  --color-neutral-200: #E0E0E0;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-050: #FCFCFC;
+  --color-neutral-010: #FFFEFC;
+  /* Sand scale */
+  --color-sand-900: #4A3F37;
+  --color-sand-800: #6B6055;
+  --color-sand-700: #8A8075;
+  --color-sand-600: #A79E94;
+  --color-sand-500: #C4BFBC;
+  --color-sand-400: #DED7D1;
+  --color-sand-300: #EFE8E0;
+  --color-sand-200: #F7EFE2;
+  --color-sand-100: #FBF7F1;
+  --color-sand-050: #FEFBF7;
+  --color-sand-010: #FFFCF8;
+  /* White */
   --color-white: #FFFFFF;
+  --color-white10: #FFFFFF1A;
+  --color-white30: #FFFFFF4D;
+  /* Black */
+  --color-black: #000000;
+  --color-black10: #0000001A;
+  --color-black30: #0000004D;
   /* Typography base tokens */
-  --font-family-primary: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
+  --font-family-primary: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-family-display: 'Broadsheet LDO', Georgia, 'Times New Roman', serif;
   --font-weight-light: 300;
   --font-weight-regular: 400;
-  --font-weight-medium: 500;
-  --font-weight-semi-bold: 600;
   --font-weight-bold: 700;
-  --font-weight-extra-bold: 800;
-  --font-weight-black: 900;
-  --font-size-1: 0.625rem;
-  --font-size-2: 0.6875rem;
-  --font-size-3: 0.8125rem;
-  --font-size-4: 0.84375rem;
-  --font-size-5: 1rem;
-  --font-size-6: 1.25rem;
-  --font-size-7: 2rem;
-  --font-size-8: 2.5rem;
-  --font-size-9: 3rem;
-  --font-size-10: 3.5rem;
-  --line-height-tight: 0.8;
-  --line-height-small: 1.05;
-  --line-height-normal: 1.25;
+  --font-size-display-xl: 5.5rem;
+  --font-size-display-lg: 4.5rem;
+  --font-size-heading-xl: 3.75rem;
+  --font-size-heading-lg: 3.5rem;
+  --font-size-heading-md: 2.5rem;
+  --font-size-heading-sm: 2rem;
+  --font-size-heading-xs: 1.5rem;
+  --font-size-heading-xxs: 1.25rem;
+  --font-size-body-lg: 1.125rem;
+  --font-size-body-md: 1rem;
+  --font-size-body-sm: 0.875rem;
+  --font-size-body-xs: 0.75rem;
+  --line-height-tight: 0.95;
+  --line-height-small: 1.1;
+  --line-height-normal: 1.2;
   --line-height-relaxed: 1.5;
-  --line-height-loose: 1.65;
   /* Radius scale */
-  --radius-none: 0;
-  --radius-xs: 0.25rem;
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --radius-xl: 1.5rem;
-  --radius-full: 9999px;
+  --radius-xs: 0.5rem;
+  --radius-sm: 1rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-xxl: 2.5rem;
+  --radius-xxxl: 3rem;
+  --radius-full: 500px;
   /* Typography styles */
-  --type-display-d1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-display-d1-font-size: 3.5rem;
-  --type-display-d1-font-weight: 800;
-  --type-display-d1-line-height: 1.5;
-  --type-display-d2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-display-d2-font-size: 3.5rem;
-  --type-display-d2-font-weight: 400;
-  --type-display-d2-line-height: 1.5;
-  --type-heading-default-h4-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-default-h4-font-size: 1.25rem;
+  --type-display-d1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-display-d1-font-size: var(--font-size-display-xl);
+  --type-display-d1-font-weight: 700;
+  --type-display-d1-line-height: 0.95;
+  --type-display-d1-letter-spacing: -0.015em;
+  --type-display-d2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-display-d2-font-size: var(--font-size-display-lg);
+  --type-display-d2-font-weight: 700;
+  --type-display-d2-line-height: 0.95;
+  --type-display-d2-letter-spacing: -0.015em;
+  --type-heading-default-h1-font-family: 'Broadsheet LDO', Georgia, 'Times New Roman', serif;
+  --type-heading-default-h1-font-size: var(--font-size-heading-xl);
+  --type-heading-default-h1-font-weight: 400;
+  --type-heading-default-h1-line-height: 1.2;
+  --type-heading-default-h1-letter-spacing: -0.015em;
+  --type-heading-default-h2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h2-font-size: var(--font-size-heading-lg);
+  --type-heading-default-h2-font-weight: 400;
+  --type-heading-default-h2-line-height: 1.2;
+  --type-heading-default-h2-letter-spacing: -0.015em;
+  --type-heading-default-h3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h3-font-size: var(--font-size-heading-md);
+  --type-heading-default-h3-font-weight: 400;
+  --type-heading-default-h3-line-height: 1.2;
+  --type-heading-default-h3-letter-spacing: -0.015em;
+  --type-heading-default-h4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h4-font-size: var(--font-size-heading-sm);
   --type-heading-default-h4-font-weight: 400;
-  --type-heading-default-h4-line-height: 1.25;
-  --type-heading-strong-h1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h1-font-size: 3rem;
+  --type-heading-default-h4-line-height: 1.2;
+  --type-heading-default-h4-letter-spacing: -0.015em;
+  --type-heading-default-h5-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h5-font-size: var(--font-size-heading-xs);
+  --type-heading-default-h5-font-weight: 400;
+  --type-heading-default-h5-line-height: 1.5;
+  --type-heading-default-h5-letter-spacing: -0.015em;
+  --type-heading-default-h6-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-default-h6-font-size: var(--font-size-heading-xxs);
+  --type-heading-default-h6-font-weight: 400;
+  --type-heading-default-h6-line-height: 1.5;
+  --type-heading-default-h6-letter-spacing: -0.015em;
+  --type-heading-strong-h1-font-family: 'Broadsheet LDO', Georgia, 'Times New Roman', serif;
+  --type-heading-strong-h1-font-size: var(--font-size-heading-xl);
   --type-heading-strong-h1-font-weight: 700;
-  --type-heading-strong-h1-line-height: 1.05;
-  --type-heading-strong-h2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h2-font-size: 2.5rem;
+  --type-heading-strong-h1-line-height: 1.2;
+  --type-heading-strong-h1-letter-spacing: -0.015em;
+  --type-heading-strong-h2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h2-font-size: var(--font-size-heading-lg);
   --type-heading-strong-h2-font-weight: 700;
-  --type-heading-strong-h2-line-height: 1.25;
-  --type-heading-strong-h3-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h3-font-size: 2rem;
-  --type-heading-strong-h3-font-weight: 600;
-  --type-heading-strong-h3-line-height: 1.25;
-  --type-heading-strong-h4-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-heading-strong-h4-font-size: 1.25rem;
-  --type-heading-strong-h4-font-weight: 600;
-  --type-heading-strong-h4-line-height: 1.25;
-  --type-body-default-b1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-default-b1-font-size: 1rem;
+  --type-heading-strong-h2-line-height: 1.1;
+  --type-heading-strong-h2-letter-spacing: -0.015em;
+  --type-heading-strong-h3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h3-font-size: var(--font-size-heading-md);
+  --type-heading-strong-h3-font-weight: 700;
+  --type-heading-strong-h3-line-height: 1.2;
+  --type-heading-strong-h3-letter-spacing: -0.015em;
+  --type-heading-strong-h4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h4-font-size: var(--font-size-heading-sm);
+  --type-heading-strong-h4-font-weight: 700;
+  --type-heading-strong-h4-line-height: 1.2;
+  --type-heading-strong-h4-letter-spacing: -0.015em;
+  --type-heading-strong-h5-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h5-font-size: var(--font-size-heading-xs);
+  --type-heading-strong-h5-font-weight: 700;
+  --type-heading-strong-h5-line-height: 1.2;
+  --type-heading-strong-h5-letter-spacing: -0.015em;
+  --type-heading-strong-h6-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-heading-strong-h6-font-size: var(--font-size-heading-xxs);
+  --type-heading-strong-h6-font-weight: 700;
+  --type-heading-strong-h6-line-height: 1.5;
+  --type-heading-strong-h6-letter-spacing: -0.015em;
+  --type-body-light-b1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b1-font-size: var(--font-size-body-lg);
+  --type-body-light-b1-font-weight: 300;
+  --type-body-light-b1-line-height: 1.5;
+  --type-body-light-b1-letter-spacing: -0.015em;
+  --type-body-light-b2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b2-font-size: var(--font-size-body-md);
+  --type-body-light-b2-font-weight: 300;
+  --type-body-light-b2-line-height: 1.5;
+  --type-body-light-b2-letter-spacing: -0.015em;
+  --type-body-light-b3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b3-font-size: var(--font-size-body-sm);
+  --type-body-light-b3-font-weight: 300;
+  --type-body-light-b3-line-height: 1.5;
+  --type-body-light-b3-letter-spacing: -0.015em;
+  --type-body-light-b4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-light-b4-font-size: var(--font-size-body-xs);
+  --type-body-light-b4-font-weight: 300;
+  --type-body-light-b4-line-height: 1.5;
+  --type-body-light-b4-letter-spacing: -0.015em;
+  --type-body-default-b1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b1-font-size: var(--font-size-body-lg);
   --type-body-default-b1-font-weight: 400;
-  --type-body-default-b1-line-height: 1.65;
-  --type-body-default-b2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-default-b2-font-size: 0.84375rem;
+  --type-body-default-b1-line-height: 1.5;
+  --type-body-default-b1-letter-spacing: -0.015em;
+  --type-body-default-b2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b2-font-size: var(--font-size-body-md);
   --type-body-default-b2-font-weight: 400;
-  --type-body-default-b2-line-height: 1.65;
-  --type-body-default-b3-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-default-b3-font-size: 0.6875rem;
+  --type-body-default-b2-line-height: 1.5;
+  --type-body-default-b2-letter-spacing: -0.015em;
+  --type-body-default-b3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b3-font-size: var(--font-size-body-sm);
   --type-body-default-b3-font-weight: 400;
-  --type-body-default-b3-line-height: 1.65;
-  --type-body-strong-b1-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-strong-b1-font-size: 1rem;
-  --type-body-strong-b1-font-weight: 500;
-  --type-body-strong-b1-line-height: 1.65;
-  --type-body-strong-b2-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-strong-b2-font-size: 0.84375rem;
-  --type-body-strong-b2-font-weight: 500;
-  --type-body-strong-b2-line-height: 1.65;
-  --type-body-strong-b3-font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica', Arial, sans-serif;
-  --type-body-strong-b3-font-size: 0.6875rem;
-  --type-body-strong-b3-font-weight: 500;
-  --type-body-strong-b3-line-height: 1.65;
-  --type-mono-m1-font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
-  --type-mono-m1-font-size: 0.8125rem;
-  --type-mono-m1-font-weight: 500;
-  --type-mono-m1-line-height: 0.8;
-  --type-mono-m1-letter-spacing: 0.1em;
-  --type-mono-m2-font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
-  --type-mono-m2-font-size: 0.6875rem;
-  --type-mono-m2-font-weight: 500;
-  --type-mono-m2-line-height: 0.8;
-  --type-mono-m2-letter-spacing: 0.1em;
-  --type-mono-m3-font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
-  --type-mono-m3-font-size: 0.625rem;
-  --type-mono-m3-font-weight: 500;
-  --type-mono-m3-line-height: 0.8;
-  --type-mono-m3-letter-spacing: 0.1em;
+  --type-body-default-b3-line-height: 1.5;
+  --type-body-default-b3-letter-spacing: -0.015em;
+  --type-body-default-b4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-default-b4-font-size: var(--font-size-body-xs);
+  --type-body-default-b4-font-weight: 400;
+  --type-body-default-b4-line-height: 1.5;
+  --type-body-default-b4-letter-spacing: -0.015em;
+  --type-body-strong-b1-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b1-font-size: var(--font-size-body-lg);
+  --type-body-strong-b1-font-weight: 700;
+  --type-body-strong-b1-line-height: 1.5;
+  --type-body-strong-b1-letter-spacing: -0.015em;
+  --type-body-strong-b2-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b2-font-size: var(--font-size-body-md);
+  --type-body-strong-b2-font-weight: 700;
+  --type-body-strong-b2-line-height: 1.5;
+  --type-body-strong-b2-letter-spacing: -0.015em;
+  --type-body-strong-b3-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b3-font-size: var(--font-size-body-sm);
+  --type-body-strong-b3-font-weight: 700;
+  --type-body-strong-b3-line-height: 1.5;
+  --type-body-strong-b3-letter-spacing: -0.015em;
+  --type-body-strong-b4-font-family: 'Helvetica', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type-body-strong-b4-font-size: var(--font-size-body-xs);
+  --type-body-strong-b4-font-weight: 700;
+  --type-body-strong-b4-line-height: 1.5;
+  --type-body-strong-b4-letter-spacing: -0.015em;
+}
+
+/* Tablet overrides (max-width: 1279px) */
+@media (max-width: 1279px) {
+  :root {
+    --font-size-display-xl: 4.5rem;
+    --font-size-display-lg: 4rem;
+    --font-size-heading-xl: 3.5rem;
+    --font-size-heading-lg: 2.5rem;
+    --font-size-heading-md: 2rem;
+    --font-size-heading-sm: 1.5rem;
+    --font-size-heading-xs: 1.375rem;
+    --radius-md: 1rem;
+  }
+}
+
+/* Mobile overrides (max-width: 767px) */
+@media (max-width: 767px) {
+  :root {
+    --font-size-display-xl: 3.75rem;
+    --font-size-display-lg: 3rem;
+    --font-size-heading-xl: 2rem;
+    --font-size-heading-lg: 1.75rem;
+    --font-size-heading-md: 1.5rem;
+    --font-size-heading-sm: 1.25rem;
+    --font-size-heading-xs: 1.125rem;
+    --font-size-heading-xxs: 0.875rem;
+    --font-size-body-lg: 1rem;
+    --font-size-body-md: 0.875rem;
+    --font-size-body-sm: 0.75rem;
+    --font-size-body-xs: 0.6875rem;
+    --radius-md: 1rem;
+    --radius-lg: 1rem;
+  }
 }
 
 /* Typography utility classes */
@@ -296,6 +462,7 @@
   font-size: var(--type-display-d1-font-size);
   font-weight: var(--type-display-d1-font-weight);
   line-height: var(--type-display-d1-line-height);
+  letter-spacing: var(--type-display-d1-letter-spacing);
 }
 
 .font-display-d2 {
@@ -303,6 +470,31 @@
   font-size: var(--type-display-d2-font-size);
   font-weight: var(--type-display-d2-font-weight);
   line-height: var(--type-display-d2-line-height);
+  letter-spacing: var(--type-display-d2-letter-spacing);
+}
+
+.font-heading-default-h1 {
+  font-family: var(--type-heading-default-h1-font-family);
+  font-size: var(--type-heading-default-h1-font-size);
+  font-weight: var(--type-heading-default-h1-font-weight);
+  line-height: var(--type-heading-default-h1-line-height);
+  letter-spacing: var(--type-heading-default-h1-letter-spacing);
+}
+
+.font-heading-default-h2 {
+  font-family: var(--type-heading-default-h2-font-family);
+  font-size: var(--type-heading-default-h2-font-size);
+  font-weight: var(--type-heading-default-h2-font-weight);
+  line-height: var(--type-heading-default-h2-line-height);
+  letter-spacing: var(--type-heading-default-h2-letter-spacing);
+}
+
+.font-heading-default-h3 {
+  font-family: var(--type-heading-default-h3-font-family);
+  font-size: var(--type-heading-default-h3-font-size);
+  font-weight: var(--type-heading-default-h3-font-weight);
+  line-height: var(--type-heading-default-h3-line-height);
+  letter-spacing: var(--type-heading-default-h3-letter-spacing);
 }
 
 .font-heading-default-h4 {
@@ -310,6 +502,23 @@
   font-size: var(--type-heading-default-h4-font-size);
   font-weight: var(--type-heading-default-h4-font-weight);
   line-height: var(--type-heading-default-h4-line-height);
+  letter-spacing: var(--type-heading-default-h4-letter-spacing);
+}
+
+.font-heading-default-h5 {
+  font-family: var(--type-heading-default-h5-font-family);
+  font-size: var(--type-heading-default-h5-font-size);
+  font-weight: var(--type-heading-default-h5-font-weight);
+  line-height: var(--type-heading-default-h5-line-height);
+  letter-spacing: var(--type-heading-default-h5-letter-spacing);
+}
+
+.font-heading-default-h6 {
+  font-family: var(--type-heading-default-h6-font-family);
+  font-size: var(--type-heading-default-h6-font-size);
+  font-weight: var(--type-heading-default-h6-font-weight);
+  line-height: var(--type-heading-default-h6-line-height);
+  letter-spacing: var(--type-heading-default-h6-letter-spacing);
 }
 
 .font-heading-strong-h1 {
@@ -317,6 +526,7 @@
   font-size: var(--type-heading-strong-h1-font-size);
   font-weight: var(--type-heading-strong-h1-font-weight);
   line-height: var(--type-heading-strong-h1-line-height);
+  letter-spacing: var(--type-heading-strong-h1-letter-spacing);
 }
 
 .font-heading-strong-h2 {
@@ -324,6 +534,7 @@
   font-size: var(--type-heading-strong-h2-font-size);
   font-weight: var(--type-heading-strong-h2-font-weight);
   line-height: var(--type-heading-strong-h2-line-height);
+  letter-spacing: var(--type-heading-strong-h2-letter-spacing);
 }
 
 .font-heading-strong-h3 {
@@ -331,6 +542,7 @@
   font-size: var(--type-heading-strong-h3-font-size);
   font-weight: var(--type-heading-strong-h3-font-weight);
   line-height: var(--type-heading-strong-h3-line-height);
+  letter-spacing: var(--type-heading-strong-h3-letter-spacing);
 }
 
 .font-heading-strong-h4 {
@@ -338,6 +550,55 @@
   font-size: var(--type-heading-strong-h4-font-size);
   font-weight: var(--type-heading-strong-h4-font-weight);
   line-height: var(--type-heading-strong-h4-line-height);
+  letter-spacing: var(--type-heading-strong-h4-letter-spacing);
+}
+
+.font-heading-strong-h5 {
+  font-family: var(--type-heading-strong-h5-font-family);
+  font-size: var(--type-heading-strong-h5-font-size);
+  font-weight: var(--type-heading-strong-h5-font-weight);
+  line-height: var(--type-heading-strong-h5-line-height);
+  letter-spacing: var(--type-heading-strong-h5-letter-spacing);
+}
+
+.font-heading-strong-h6 {
+  font-family: var(--type-heading-strong-h6-font-family);
+  font-size: var(--type-heading-strong-h6-font-size);
+  font-weight: var(--type-heading-strong-h6-font-weight);
+  line-height: var(--type-heading-strong-h6-line-height);
+  letter-spacing: var(--type-heading-strong-h6-letter-spacing);
+}
+
+.font-body-light-b1 {
+  font-family: var(--type-body-light-b1-font-family);
+  font-size: var(--type-body-light-b1-font-size);
+  font-weight: var(--type-body-light-b1-font-weight);
+  line-height: var(--type-body-light-b1-line-height);
+  letter-spacing: var(--type-body-light-b1-letter-spacing);
+}
+
+.font-body-light-b2 {
+  font-family: var(--type-body-light-b2-font-family);
+  font-size: var(--type-body-light-b2-font-size);
+  font-weight: var(--type-body-light-b2-font-weight);
+  line-height: var(--type-body-light-b2-line-height);
+  letter-spacing: var(--type-body-light-b2-letter-spacing);
+}
+
+.font-body-light-b3 {
+  font-family: var(--type-body-light-b3-font-family);
+  font-size: var(--type-body-light-b3-font-size);
+  font-weight: var(--type-body-light-b3-font-weight);
+  line-height: var(--type-body-light-b3-line-height);
+  letter-spacing: var(--type-body-light-b3-letter-spacing);
+}
+
+.font-body-light-b4 {
+  font-family: var(--type-body-light-b4-font-family);
+  font-size: var(--type-body-light-b4-font-size);
+  font-weight: var(--type-body-light-b4-font-weight);
+  line-height: var(--type-body-light-b4-line-height);
+  letter-spacing: var(--type-body-light-b4-letter-spacing);
 }
 
 .font-body-default-b1 {
@@ -345,6 +606,7 @@
   font-size: var(--type-body-default-b1-font-size);
   font-weight: var(--type-body-default-b1-font-weight);
   line-height: var(--type-body-default-b1-line-height);
+  letter-spacing: var(--type-body-default-b1-letter-spacing);
 }
 
 .font-body-default-b2 {
@@ -352,6 +614,7 @@
   font-size: var(--type-body-default-b2-font-size);
   font-weight: var(--type-body-default-b2-font-weight);
   line-height: var(--type-body-default-b2-line-height);
+  letter-spacing: var(--type-body-default-b2-letter-spacing);
 }
 
 .font-body-default-b3 {
@@ -359,6 +622,15 @@
   font-size: var(--type-body-default-b3-font-size);
   font-weight: var(--type-body-default-b3-font-weight);
   line-height: var(--type-body-default-b3-line-height);
+  letter-spacing: var(--type-body-default-b3-letter-spacing);
+}
+
+.font-body-default-b4 {
+  font-family: var(--type-body-default-b4-font-family);
+  font-size: var(--type-body-default-b4-font-size);
+  font-weight: var(--type-body-default-b4-font-weight);
+  line-height: var(--type-body-default-b4-line-height);
+  letter-spacing: var(--type-body-default-b4-letter-spacing);
 }
 
 .font-body-strong-b1 {
@@ -366,6 +638,7 @@
   font-size: var(--type-body-strong-b1-font-size);
   font-weight: var(--type-body-strong-b1-font-weight);
   line-height: var(--type-body-strong-b1-line-height);
+  letter-spacing: var(--type-body-strong-b1-letter-spacing);
 }
 
 .font-body-strong-b2 {
@@ -373,6 +646,7 @@
   font-size: var(--type-body-strong-b2-font-size);
   font-weight: var(--type-body-strong-b2-font-weight);
   line-height: var(--type-body-strong-b2-line-height);
+  letter-spacing: var(--type-body-strong-b2-letter-spacing);
 }
 
 .font-body-strong-b3 {
@@ -380,28 +654,13 @@
   font-size: var(--type-body-strong-b3-font-size);
   font-weight: var(--type-body-strong-b3-font-weight);
   line-height: var(--type-body-strong-b3-line-height);
+  letter-spacing: var(--type-body-strong-b3-letter-spacing);
 }
 
-.font-mono-m1 {
-  font-family: var(--type-mono-m1-font-family);
-  font-size: var(--type-mono-m1-font-size);
-  font-weight: var(--type-mono-m1-font-weight);
-  line-height: var(--type-mono-m1-line-height);
-  letter-spacing: var(--type-mono-m1-letter-spacing);
-}
-
-.font-mono-m2 {
-  font-family: var(--type-mono-m2-font-family);
-  font-size: var(--type-mono-m2-font-size);
-  font-weight: var(--type-mono-m2-font-weight);
-  line-height: var(--type-mono-m2-line-height);
-  letter-spacing: var(--type-mono-m2-letter-spacing);
-}
-
-.font-mono-m3 {
-  font-family: var(--type-mono-m3-font-family);
-  font-size: var(--type-mono-m3-font-size);
-  font-weight: var(--type-mono-m3-font-weight);
-  line-height: var(--type-mono-m3-line-height);
-  letter-spacing: var(--type-mono-m3-letter-spacing);
+.font-body-strong-b4 {
+  font-family: var(--type-body-strong-b4-font-family);
+  font-size: var(--type-body-strong-b4-font-size);
+  font-weight: var(--type-body-strong-b4-font-weight);
+  line-height: var(--type-body-strong-b4-line-height);
+  letter-spacing: var(--type-body-strong-b4-letter-spacing);
 }
